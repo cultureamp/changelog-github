@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/main/.schema/devbox.schema.json",
-  "packages": ["nodejs@20.16.0"],
+  "packages": ["nodejs@20.20.1"],
   "env": {
     "DEVBOX_COREPACK_ENABLED": "1",
     "npm_config_python": "/usr/bin/python3"
